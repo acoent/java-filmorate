@@ -1,10 +1,22 @@
 # Filmorate
 
+Filmorate is a social service for rating movies and interacting with other users.
+
+## Run and test
+
+From the repository root, use JDK 21 and Maven:
+
+```sh
+mvn test
+mvn spring-boot:run
+```
+
+The API listens at `http://localhost:8080` and uses a local file-backed H2 database. With the application running, send `GET /films` to list films.
+
 ## Database ER Diagram
 
-![ER-диаграмма Filmorate](db-diagram.png)
+![Filmorate entity relationship diagram](db-diagram.png)
 
-Filmorate is a social service for rating movies and interacting with other users.
 
 ## Main Database Tables
 
